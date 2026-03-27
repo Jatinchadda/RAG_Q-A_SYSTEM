@@ -113,7 +113,9 @@ streamlit run app.py
 ## 👨‍💻 Author
 
 **Jatin Chadda**
+
 🔗 GitHub: https://github.com/Jatinchadda/RAG_Q-A_SYSTEM
+
 💼 LinkedIn: https://www.linkedin.com/in/jatin-chadda-071574288/
 
 ---
